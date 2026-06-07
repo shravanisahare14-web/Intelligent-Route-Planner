@@ -1,0 +1,12 @@
+u,v,lat_u,lon_u,lat_v,lon_v,distance_m,speed_kph,toll,road_class
+Mall,Home,12.9716,77.5946,12.9780,77.5700,1200,40,0,primary
+Home,Office,12.9780,77.5700,12.9900,77.6200,1300,50,0,secondary
+Home,College,12.9780,77.5700,12.9600,77.6100,1800,40,0,secondary
+College,Park,12.9600,77.6100,12.9300,77.5800,2100,30,0,residential
+Office,Hospital,12.9900,77.6200,12.9200,77.5500,1200,50,0,primary
+Hospital,Hub_I,12.9200,77.5500,12.9500,77.6500,1300,45,0,secondary
+Hub_I,Destination_J,12.9500,77.6500,13.1986,77.7066,1300,70,0,primary
+Mall,Station,12.9716,77.5946,12.9400,77.5200,2000,40,0,secondary
+Station,Airport,12.9400,77.5200,12.9100,77.5900,1900,35,0,residential
+Airport,Hub_I,12.9100,77.5900,12.9500,77.6500,1400,40,0,secondary
+Park,Destination_J,12.9300,77.5800,13.1986,77.7066,3200,50,0,primary
